@@ -11,6 +11,17 @@ During this term, we'll be focused on two main goals:
 
 Everyone will have the chance to work on both projects, but may specialize in one or the other.  It is hoped that working a new, greenfield project (Starchart), along side a mature one (Telescope), will give people the opportunity to experience both types of work.
 
+## Submissions
+
+Students are expected to do the following:
+
+1. Attend and Participate in all Meetings on Teams and in Slack
+2. Actively maintain the issues (triage), repos, CI, etc. in order to keep the projects running smoothly
+3. Submit regular (i.e., at least weekly) pull requests and code reviews
+4. Submit 1 blog post or YouTube video (either is fine) every week via Telescope to document their progress, learning, and project efforts
+
+At the end of each week, formal documentation of all project activity should be added to the [[Submissions]] page.
+
 ## People
 
 |Name | GitHub | Blog |
