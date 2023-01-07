@@ -2,6 +2,15 @@
 
 Welcome to the course wiki for DPS911 and OSD700 for the Winter 2023 term.
 
+## Course Overview
+
+During this term, we'll be focused on two main goals:
+
+1. Design and Implement [Starchart](https://github.com/Seneca-CDOT/starchart) 1.0 from scratch
+2. Maintain and Improve [Telescope](https://github.com/Seneca-CDOT/telescope) from 3.x to 4.x
+
+Everyone will have the chance to work on both projects, but may specialize in one or the other.  It is hoped that working a new, greenfield project (Starchart), along side a mature one (Telescope), will give people the opportunity to experience both types of work.
+
 ## People
 
 |Name | GitHub | Blog |
