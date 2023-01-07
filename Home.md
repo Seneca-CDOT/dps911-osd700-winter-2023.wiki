@@ -36,4 +36,4 @@ Welcome to the course wiki for DPS911 and OSD700 for the Winter 2023 term.
 | 11 - Mar 27 | Planning 0.9, Release 0.8  | Release 3.9     | 1-TBD, 2-TBD, Backup-TBD |
 | 12 - Apr 3  | Planning 1.0a, Release 0.9 | Release 4.0a    | 1-TBD, 2-TBD, Backup-TBD |
 | 13 - Apr 10 | Release 1.0a               | Release 4.0     | 1-TBD, 2-TBD, Backup-TBD |
-| 13 - Apr 10 | Release 1.0                |                 | 1-TBD, 2-TBD, Backup-TBD |
+| 14 - Apr 17 | Release 1.0                |                 | 1-TBD, 2-TBD, Backup-TBD |
