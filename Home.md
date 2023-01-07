@@ -57,3 +57,8 @@ At the end of each week, formal documentation of all project activity should be 
 | 12 - Apr 3  | Planning 1.0a, Release 0.9 | Release 4.0a    | 1-TBD, 2-TBD, Backup-TBD |
 | 13 - Apr 10 | Release 1.0a               | Release 4.0     | 1-TBD, 2-TBD, Backup-TBD |
 | 14 - Apr 17 | Release 1.0                |                 | 1-TBD, 2-TBD, Backup-TBD |
+
+## Resources
+
+1. [[How to Review Pull Requests]]
+2. 
