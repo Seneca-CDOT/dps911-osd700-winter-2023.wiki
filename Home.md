@@ -15,10 +15,11 @@ Everyone will have the chance to work on both projects, but may specialize in on
 
 Students are expected to do the following:
 
-1. Attend and Participate in all Meetings on Teams and in Slack
+1. Default to *Action* over *Inaction*, prefer *Getting Involved* to *Wait and See*. This is *your* project, own it, make it happen.  Be proud of if.
+1. Attend and Participate in all Meetings, on Teams, Slack, and GitHub
 2. Actively maintain the issues (triage), repos, CI, etc. in order to keep the projects running smoothly
-3. Submit regular (i.e., at least weekly) pull requests and code reviews
-4. Submit 1 blog post or YouTube video (either is fine) every week via Telescope to document their progress, learning, and project efforts
+3. Submit regular (i.e., at least weekly) pull requests and stay on top of code reviews. Make sure you are always moving things forward.
+4. Submit 1 blog post or YouTube video (either is fine) every week via Telescope to document progress, learning, and project efforts.  Show us what you did, talk about what you learned, reflect on how its going and what you'll do next week.
 
 At the end of each week, formal documentation of all project activity should be added to the [[Submissions]] page.
 
