@@ -40,6 +40,14 @@ At the end of each week, formal documentation of all project activity should be 
 
 ## Schedule
 
+After the initial course intro and ramp-up period, each week will look the same:
+
+- Triage existing Issues/PRs
+- Plan upcoming Release
+- Complete current Release
+
+Each week two students will play the role of Sherrif (see [[How to be a Sherrif]]), with a third as backup in case of emergency.  The Sherrifs are responsible for managing the project, running meetings, and releases, as well as keeping everyone on track.  All students will play this role multiple times during the term.
+
 |Week         | Starchart                  | Telescope       | Sherrifs                 |
 |-------------|----------------------------|-----------------|--------------------------|
 | 1 - Jan 9   | Intro                      | Intro           | N/A                      |
@@ -62,3 +70,4 @@ At the end of each week, formal documentation of all project activity should be 
 
 1. [[How to Review Pull Requests]]
 2. [[How to Run a Triage Meeting]]
+3. [[How to be a Sherrif]]
