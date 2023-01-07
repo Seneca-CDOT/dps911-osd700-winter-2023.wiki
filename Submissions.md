@@ -1,3 +1,211 @@
 Each student is responsible to keep this page updated weekly with all progress on their efforts.
 
-Week 1
+## Week 1
+
+|Name                    | Blog/Video (URLs)| Completed PRs (URLs) |
+|------------------------|------------------|----------------------|
+| Stefan Frunza          |                  |                      |
+| Mario Leonardo         |                  |                      |
+| Denes Adam Dolhay      |                  |                      |
+| Wonkeun No             |                  |                      |
+| Chen-Yuan Chu          |                  |                      |
+| Taimoor Dawami         |                  |                      |
+| Eakampreet Singh       |                  |                      |
+| Anshul Gandhi          |                  |                      |
+| Tymur Levtsun          |                  |                      |
+| Gulnur Baimukhambetova |                  |                      |
+
+## Week 2
+
+|Name                    | Blog/Video (URLs)| Completed PRs (URLs) |
+|------------------------|------------------|----------------------|
+| Stefan Frunza          |                  |                      |
+| Mario Leonardo         |                  |                      |
+| Denes Adam Dolhay      |                  |                      |
+| Wonkeun No             |                  |                      |
+| Chen-Yuan Chu          |                  |                      |
+| Taimoor Dawami         |                  |                      |
+| Eakampreet Singh       |                  |                      |
+| Anshul Gandhi          |                  |                      |
+| Tymur Levtsun          |                  |                      |
+| Gulnur Baimukhambetova |                  |                      |
+
+## Week 3
+
+|Name                    | Blog/Video (URLs)| Completed PRs (URLs) |
+|------------------------|------------------|----------------------|
+| Stefan Frunza          |                  |                      |
+| Mario Leonardo         |                  |                      |
+| Denes Adam Dolhay      |                  |                      |
+| Wonkeun No             |                  |                      |
+| Chen-Yuan Chu          |                  |                      |
+| Taimoor Dawami         |                  |                      |
+| Eakampreet Singh       |                  |                      |
+| Anshul Gandhi          |                  |                      |
+| Tymur Levtsun          |                  |                      |
+| Gulnur Baimukhambetova |                  |                      |
+
+## Week 4
+
+|Name                    | Blog/Video (URLs)| Completed PRs (URLs) |
+|------------------------|------------------|----------------------|
+| Stefan Frunza          |                  |                      |
+| Mario Leonardo         |                  |                      |
+| Denes Adam Dolhay      |                  |                      |
+| Wonkeun No             |                  |                      |
+| Chen-Yuan Chu          |                  |                      |
+| Taimoor Dawami         |                  |                      |
+| Eakampreet Singh       |                  |                      |
+| Anshul Gandhi          |                  |                      |
+| Tymur Levtsun          |                  |                      |
+| Gulnur Baimukhambetova |                  |                      |
+
+## Week 5
+
+|Name                    | Blog/Video (URLs)| Completed PRs (URLs) |
+|------------------------|------------------|----------------------|
+| Stefan Frunza          |                  |                      |
+| Mario Leonardo         |                  |                      |
+| Denes Adam Dolhay      |                  |                      |
+| Wonkeun No             |                  |                      |
+| Chen-Yuan Chu          |                  |                      |
+| Taimoor Dawami         |                  |                      |
+| Eakampreet Singh       |                  |                      |
+| Anshul Gandhi          |                  |                      |
+| Tymur Levtsun          |                  |                      |
+| Gulnur Baimukhambetova |                  |                      |
+
+## Week 6
+
+|Name                    | Blog/Video (URLs)| Completed PRs (URLs) |
+|------------------------|------------------|----------------------|
+| Stefan Frunza          |                  |                      |
+| Mario Leonardo         |                  |                      |
+| Denes Adam Dolhay      |                  |                      |
+| Wonkeun No             |                  |                      |
+| Chen-Yuan Chu          |                  |                      |
+| Taimoor Dawami         |                  |                      |
+| Eakampreet Singh       |                  |                      |
+| Anshul Gandhi          |                  |                      |
+| Tymur Levtsun          |                  |                      |
+| Gulnur Baimukhambetova |                  |                      |
+
+## Week 7
+
+|Name                    | Blog/Video (URLs)| Completed PRs (URLs) |
+|------------------------|------------------|----------------------|
+| Stefan Frunza          |                  |                      |
+| Mario Leonardo         |                  |                      |
+| Denes Adam Dolhay      |                  |                      |
+| Wonkeun No             |                  |                      |
+| Chen-Yuan Chu          |                  |                      |
+| Taimoor Dawami         |                  |                      |
+| Eakampreet Singh       |                  |                      |
+| Anshul Gandhi          |                  |                      |
+| Tymur Levtsun          |                  |                      |
+| Gulnur Baimukhambetova |                  |                      |
+
+## Week 8
+
+|Name                    | Blog/Video (URLs)| Completed PRs (URLs) |
+|------------------------|------------------|----------------------|
+| Stefan Frunza          |                  |                      |
+| Mario Leonardo         |                  |                      |
+| Denes Adam Dolhay      |                  |                      |
+| Wonkeun No             |                  |                      |
+| Chen-Yuan Chu          |                  |                      |
+| Taimoor Dawami         |                  |                      |
+| Eakampreet Singh       |                  |                      |
+| Anshul Gandhi          |                  |                      |
+| Tymur Levtsun          |                  |                      |
+| Gulnur Baimukhambetova |                  |                      |
+
+## Week 9
+
+|Name                    | Blog/Video (URLs)| Completed PRs (URLs) |
+|------------------------|------------------|----------------------|
+| Stefan Frunza          |                  |                      |
+| Mario Leonardo         |                  |                      |
+| Denes Adam Dolhay      |                  |                      |
+| Wonkeun No             |                  |                      |
+| Chen-Yuan Chu          |                  |                      |
+| Taimoor Dawami         |                  |                      |
+| Eakampreet Singh       |                  |                      |
+| Anshul Gandhi          |                  |                      |
+| Tymur Levtsun          |                  |                      |
+| Gulnur Baimukhambetova |                  |                      |
+
+## Week 10
+
+|Name                    | Blog/Video (URLs)| Completed PRs (URLs) |
+|------------------------|------------------|----------------------|
+| Stefan Frunza          |                  |                      |
+| Mario Leonardo         |                  |                      |
+| Denes Adam Dolhay      |                  |                      |
+| Wonkeun No             |                  |                      |
+| Chen-Yuan Chu          |                  |                      |
+| Taimoor Dawami         |                  |                      |
+| Eakampreet Singh       |                  |                      |
+| Anshul Gandhi          |                  |                      |
+| Tymur Levtsun          |                  |                      |
+| Gulnur Baimukhambetova |                  |                      |
+
+## Week 11
+
+|Name                    | Blog/Video (URLs)| Completed PRs (URLs) |
+|------------------------|------------------|----------------------|
+| Stefan Frunza          |                  |                      |
+| Mario Leonardo         |                  |                      |
+| Denes Adam Dolhay      |                  |                      |
+| Wonkeun No             |                  |                      |
+| Chen-Yuan Chu          |                  |                      |
+| Taimoor Dawami         |                  |                      |
+| Eakampreet Singh       |                  |                      |
+| Anshul Gandhi          |                  |                      |
+| Tymur Levtsun          |                  |                      |
+| Gulnur Baimukhambetova |                  |                      |
+
+## Week 12
+
+|Name                    | Blog/Video (URLs)| Completed PRs (URLs) |
+|------------------------|------------------|----------------------|
+| Stefan Frunza          |                  |                      |
+| Mario Leonardo         |                  |                      |
+| Denes Adam Dolhay      |                  |                      |
+| Wonkeun No             |                  |                      |
+| Chen-Yuan Chu          |                  |                      |
+| Taimoor Dawami         |                  |                      |
+| Eakampreet Singh       |                  |                      |
+| Anshul Gandhi          |                  |                      |
+| Tymur Levtsun          |                  |                      |
+| Gulnur Baimukhambetova |                  |                      |
+
+## Week 13
+
+|Name                    | Blog/Video (URLs)| Completed PRs (URLs) |
+|------------------------|------------------|----------------------|
+| Stefan Frunza          |                  |                      |
+| Mario Leonardo         |                  |                      |
+| Denes Adam Dolhay      |                  |                      |
+| Wonkeun No             |                  |                      |
+| Chen-Yuan Chu          |                  |                      |
+| Taimoor Dawami         |                  |                      |
+| Eakampreet Singh       |                  |                      |
+| Anshul Gandhi          |                  |                      |
+| Tymur Levtsun          |                  |                      |
+| Gulnur Baimukhambetova |                  |                      |
+
+## Week 14
+
+|Name                    | Blog/Video (URLs)| Completed PRs (URLs) |
+|------------------------|------------------|----------------------|
+| Stefan Frunza          |                  |                      |
+| Mario Leonardo         |                  |                      |
+| Denes Adam Dolhay      |                  |                      |
+| Wonkeun No             |                  |                      |
+| Chen-Yuan Chu          |                  |                      |
+| Taimoor Dawami         |                  |                      |
+| Eakampreet Singh       |                  |                      |
+| Anshul Gandhi          |                  |                      |
+| Tymur Levtsun          |                  |                      |
+| Gulnur Baimukhambetova |                  |                      |
