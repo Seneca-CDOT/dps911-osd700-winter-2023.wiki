@@ -5,6 +5,11 @@
 - Confirm everyone has picked a [technology in the Starchart Tech Stack](https://github.com/Seneca-CDOT/starchart/wiki/Tech-Stack) to research and present
 - Discussion of [Startchart](https://github.com/Seneca-CDOT/starchart)
 - Demo of [Starchart prototype](https://github.com/Seneca-CDOT/starchart/pull/3)
+    - `docker compose up` to start all the containers
+    - `docker exec -it primary /home/pdns/setup.sh` to set up the starchart.invalid zone on primary DNS server
+    - http://localhost:3000 to start web app
+    - Create a subdomain (e.g., `demo`)
+    - Crate a wildcard certificate
 - Review of [How to be a Sherrif](https://github.com/Seneca-CDOT/dps911-osd700-winter-2023/wiki/How-to-be-a-Sherrif)
 - Review of [How to Review Pull Requests](https://github.com/Seneca-CDOT/dps911-osd700-winter-2023/wiki/How-to-Review-Pull-Requests)
 
