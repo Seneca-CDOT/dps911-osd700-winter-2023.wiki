@@ -9,7 +9,9 @@
     - `docker exec -it primary /home/pdns/setup.sh` to set up the starchart.invalid zone on primary DNS server
     - http://localhost:3000 to start web app
     - Create a subdomain (e.g., `demo`)
-    - Crate a wildcard certificate
+    - Create a wildcard certificate, private key
+    - Discussion of [PEM files](https://en.wikipedia.org/wiki/Privacy-Enhanced_Mail)
+    - How to [decode PEM files](https://8gwifi.org/PemParserFunctions.jsp)
 - Review of [How to be a Sherrif](https://github.com/Seneca-CDOT/dps911-osd700-winter-2023/wiki/How-to-be-a-Sherrif)
 - Review of [How to Review Pull Requests](https://github.com/Seneca-CDOT/dps911-osd700-winter-2023/wiki/How-to-Review-Pull-Requests)
 
