@@ -35,7 +35,6 @@ At the end of each week, formal documentation of all project activity should be 
 | Chen-Yuan Chu | [cychu42](https://github.com/cychu42) | https://dev.to/cychu42
 | Taimoor Dawami | [SerpentBytes](https://github.com/SerpentBytes) | https://dev.to/tdaw
 | Eakampreet Singh | [Eakam1007](https://github.com/Eakam1007) | https://dev.to/eakam |
-| Anshul Gandhi | [anshul137](https://github.com/anshul137) | https://dev.to/anshul137 |
 | Tymur Levtsun | [myrfion](https://github.com/Myrfion) | https://dev.to/myrfion |
 | Gulnur Baimukhambetova |  [gulyapulya](https://github.com/gulyapulya) | https://dev.to/gulyapulya |
 
