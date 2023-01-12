@@ -54,7 +54,7 @@ Each week two students will play the role of Sherrif (see [[How to be a Sherrif]
 | 2 - Jan 16  | Learning, Prototyping      | Triage, Research| David Humphrey           |
 | 3 - Jan 23  | Planning                   | Planning        | David Humphrey           |
 | 4 - Jan 30  | Planning 0.2, Release 0.1  | Release 3.2     | 1-Chen-Yuan, 2-Denes Adam Dolhay, Backup-Won |
-| 5 - Feb 6   | Planning 0.3, Release 0.2  | Release 3.3     | 1-Denes Adam Dolhay, 2-Chen-Yuan, Backup-Taimoor |
+| 5 - Feb 6   | Planning 0.3, Release 0.2  | Release 3.3     | 1-Denes Adam Dolhay, 2-Chen-Yuan, Backup-TBD |
 | 6 - Feb 13  | Planning 0.4, Release 0.3  | Release 3.4     | 1-Won, 2-Taimoor, Backup-Chen-Yuan |
 | 7 - Feb 20  | Planning 0.5, Release 0.4  | Release 3.5     | 1-TBD, 2-Taimoor, Backup-Denes Adam Dolhay |
 | Study Week  |                            |                 |                          |
