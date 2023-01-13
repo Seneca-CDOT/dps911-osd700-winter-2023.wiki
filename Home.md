@@ -56,11 +56,11 @@ Each week two students will play the role of Sherrif (see [[How to be a Sherrif]
 | 4 - Jan 30  | Planning 0.2, Release 0.1  | Release 3.2     | 1-Chen-Yuan, 2-Denes Adam Dolhay, Backup-Won |
 | 5 - Feb 6   | Planning 0.3, Release 0.2  | Release 3.3     | 1-Denes Adam Dolhay, 2-Chen-Yuan, Backup-Mario |
 | 6 - Feb 13  | Planning 0.4, Release 0.3  | Release 3.4     | 1-Won, 2-Taimoor, Backup-Chen-Yuan |
-| 7 - Feb 20  | Planning 0.5, Release 0.4  | Release 3.5     | 1-TBD, 2-Taimoor, Backup-Denes Adam Dolhay |
+| 7 - Feb 20  | Planning 0.5, Release 0.4  | Release 3.5     | 1-Stefan, 2-Taimoor, Backup-Denes Adam Dolhay |
 | Study Week  |                            |                 |                          |
-| 8 - Feb 20  | Planning 0.6, Release 0.5  | Release 3.6     | 1-TBD, 2-TBD, Backup-TBD |
-| 9 - Mar 13  | Planning 0.7, Release 0.6  | Release 3.7     | 1-TBD, 2-TBD, Backup-TBD |
-| 10 - Mar 20 | Planning 0.8, Release 0.7  | Release 3.8     | 1-TBD, 2-TBD, Backup-TBD |
+| 8 - Feb 20  | Planning 0.6, Release 0.5  | Release 3.6     | 1-TBD, 2-TBD, Backup-Stefan |
+| 9 - Mar 13  | Planning 0.7, Release 0.6  | Release 3.7     | 1-Stefan, 2-TBD, Backup-TBD |
+| 10 - Mar 20 | Planning 0.8, Release 0.7  | Release 3.8     | 1-Stefan, 2-TBD, Backup-TBD |
 | 11 - Mar 27 | Planning 0.9, Release 0.8  | Release 3.9     | 1-TBD, 2-TBD, Backup-TBD |
 | 12 - Apr 3  | Planning 1.0a, Release 0.9 | Release 4.0a    | 1-TBD, 2-TBD, Backup-TBD |
 | 13 - Apr 10 | Release 1.0a               | Release 4.0     | 1-TBD, 2-TBD, Backup-TBD |
