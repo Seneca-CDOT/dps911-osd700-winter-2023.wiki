@@ -4,7 +4,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
-| Stefan Frunza          |   https://dev.to/sfrunza13/getting-setup-3g0f               |                                 |
+| Stefan Frunza          |   [Setup for Telescope](https://dev.to/sfrunza13/getting-setup-3g0f)               |                                 |
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      |                  |                                 |
 | Wonkeun No             |                  |                                 |
