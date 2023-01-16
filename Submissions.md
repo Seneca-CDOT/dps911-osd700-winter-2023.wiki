@@ -11,7 +11,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Chen-Yuan Chu          | [Setup for Telescope](https://dev.to/cychu42/setup-for-telescope-6nk) |                                 |
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       | [Setting up Telescope](https://dev.to/eakam/setting-up-telescope-2619) |                                 |
-| Tymur Levtsun          |                  |                                 |
+| Tymur Levtsun          | [Remix](https://github.com/Seneca-CDOT/starchart/wiki/Remix)                 |                                 |
 | Gulnur Baimukhambetova |                  |                                 |
 
 ## Week 2
