@@ -36,7 +36,6 @@ At the end of each week, formal documentation of all project activity should be 
 | Taimoor Dawami | [SerpentBytes](https://github.com/SerpentBytes) | https://dev.to/tdaw
 | Eakampreet Singh | [Eakam1007](https://github.com/Eakam1007) | https://dev.to/eakam |
 | Tymur Levtsun | [myrfion](https://github.com/Myrfion) | https://dev.to/myrfion |
-| Gulnur Baimukhambetova |  [gulyapulya](https://github.com/gulyapulya) | https://dev.to/gulyapulya |
 
 ## Schedule
 
@@ -46,9 +45,9 @@ After the initial course intro and ramp-up period, each week will look the same:
 - Plan upcoming Release
 - Complete current Release
 
-Each week two students will play the role of Sherrif (see [[How to be a Sherrif]]), with a third as backup in case of emergency.  The Sherrifs are responsible for managing the project, running meetings, and releases, as well as keeping everyone on track.  All students will play this role multiple times during the term.
+Each week two students will play the role of Sheriff (see [[How to be a Sherrif]]), with a third as backup in case of emergency.  The Sheriffs are responsible for managing the project, running meetings, and releases, as well as keeping everyone on track.  All students will play this role multiple times during the term.
 
-|Week         | Starchart                  | Telescope       | Sherrifs                 |
+|Week         | Starchart                  | Telescope       | Sheriffs                 |
 |-------------|----------------------------|-----------------|--------------------------|
 | 1 - Jan 9   | Intro                      | Intro           | N/A                      |
 | 2 - Jan 16  | Learning, Prototyping      | Triage, Research| David Humphrey           |
