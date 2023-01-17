@@ -12,7 +12,6 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       | [Setting up Telescope](https://dev.to/eakam/setting-up-telescope-2619) |                                 |
 | Tymur Levtsun          | [Remix](https://github.com/Seneca-CDOT/starchart/wiki/Remix)                 |                                 |
-| Gulnur Baimukhambetova |                  |                                 |
 
 ## Week 2
 
@@ -26,7 +25,6 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
 | Tymur Levtsun          |                  |                                 |
-| Gulnur Baimukhambetova |                  |                                 |
 
 ## Week 3
 
@@ -40,7 +38,6 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
 | Tymur Levtsun          |                  |                                 |
-| Gulnur Baimukhambetova |                  |                                 |
 
 ## Week 4
 
@@ -54,7 +51,6 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
 | Tymur Levtsun          |                  |                                 |
-| Gulnur Baimukhambetova |                  |                                 |
 
 ## Week 5
 
@@ -68,7 +64,6 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
 | Tymur Levtsun          |                  |                                 |
-| Gulnur Baimukhambetova |                  |                                 |
 
 ## Week 6
 
@@ -82,7 +77,6 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
 | Tymur Levtsun          |                  |                                 |
-| Gulnur Baimukhambetova |                  |                                 |
 
 ## Week 7
 
@@ -96,7 +90,6 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
 | Tymur Levtsun          |                  |                                 |
-| Gulnur Baimukhambetova |                  |                                 |
 
 ## Week 8
 
@@ -110,7 +103,6 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
 | Tymur Levtsun          |                  |                                 |
-| Gulnur Baimukhambetova |                  |                                 |
 
 ## Week 9
 
@@ -124,7 +116,6 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
 | Tymur Levtsun          |                  |                                 |
-| Gulnur Baimukhambetova |                  |                                 |
 
 ## Week 10
 
@@ -138,7 +129,6 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
 | Tymur Levtsun          |                  |                                 |
-| Gulnur Baimukhambetova |                  |                                 |
 
 ## Week 11
 
@@ -152,7 +142,6 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
 | Tymur Levtsun          |                  |                                 |
-| Gulnur Baimukhambetova |                  |                                 |
 
 ## Week 12
 
@@ -166,7 +155,6 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
 | Tymur Levtsun          |                  |                                 |
-| Gulnur Baimukhambetova |                  |                                 |
 
 ## Week 13
 
@@ -180,7 +168,6 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
 | Tymur Levtsun          |                  |                                 |
-| Gulnur Baimukhambetova |                  |                                 |
 
 ## Week 14
 
@@ -194,4 +181,3 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
 | Tymur Levtsun          |                  |                                 |
-| Gulnur Baimukhambetova |                  |                                 |
