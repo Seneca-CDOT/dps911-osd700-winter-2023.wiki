@@ -36,6 +36,7 @@ At the end of each week, formal documentation of all project activity should be 
 | Taimoor Dawami | [SerpentBytes](https://github.com/SerpentBytes) | https://dev.to/tdaw
 | Eakampreet Singh | [Eakam1007](https://github.com/Eakam1007) | https://dev.to/eakam |
 | Tymur Levtsun | [myrfion](https://github.com/Myrfion) | https://dev.to/myrfion |
+| Alex Romanova | [sirinoks](https://github.com/sirinoks) | https://dev.to/sirinoks |
 
 ## Schedule
 
