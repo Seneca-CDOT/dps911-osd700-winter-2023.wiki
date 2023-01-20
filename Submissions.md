@@ -20,7 +20,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Stefan Frunza          |                  |                                 |
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      | [Post](https://dev.to/dadolhay/week-2-my-part-in-the-project-556i) |                                 |
-| Wonkeun No             |                  |                                 |
+| Wonkeun No             | [Initiating a Team Project Creating Domains for Seneca Student](https://dev.to/genne23v/initiating-a-team-project-creating-domains-for-student-cdo)                 |                                 |
 | Chen-Yuan Chu          | [Charting the Starchart](https://dev.to/cychu42/charting-the-starchart-2lkm) |                                 |
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
