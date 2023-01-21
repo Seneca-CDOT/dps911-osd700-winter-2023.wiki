@@ -30,7 +30,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
-| Stefan Frunza          |                  |                                 |
+| Stefan Frunza          |   https://dev.to/sfrunza13/choosing-a-path-16b6               |                                 |
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      |                  |                                 |
 | Wonkeun No             |                  |                                 |
