@@ -10,7 +10,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Wonkeun No             | [Setting Telescope Dev Environment](https://dev.to/genne23v/setting-telescope-dev-environment-55n9)                 |                                 |
 | Chen-Yuan Chu          | [Setup for Telescope](https://dev.to/cychu42/setup-for-telescope-6nk) | [MySQL](https://github.com/Seneca-CDOT/starchart/wiki/MySQL) |
 | Taimoor Dawami         |   [Setting up Telescope and more](https://dev.to/tdaw/osd700-setting-up-telescope-and-more-18bf)               |                                 |
-| Eakampreet Singh       | [Setting up Telescope](https://dev.to/eakam/setting-up-telescope-2619) |                                 |
+| Eakampreet Singh       | [Setting up Telescope](https://dev.to/eakam/setting-up-telescope-2619) | [Playwright](https://github.com/Seneca-CDOT/starchart/wiki/Playwright), [Telescope - documentation typo fix](https://github.com/Seneca-CDOT/telescope/pull/3786) |
 | Tymur Levtsun          | [Setting up Telescope](https://dev.to/myrfion/telescope-how-i-set-it-up-1afm)                 | [Remix](https://github.com/Seneca-CDOT/starchart/wiki/Remix)                                |
 
 ## Week 2
@@ -23,7 +23,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Wonkeun No             | [Initiating a Team Project Creating Domains for Seneca Student](https://dev.to/genne23v/initiating-a-team-project-creating-domains-for-student-cdo)                 |                                 |
 | Chen-Yuan Chu          | [Charting the Starchart](https://dev.to/cychu42/charting-the-starchart-2lkm) |                                 |
 | Taimoor Dawami         |[Planning: Using Satellite in Remix Blues-Stack Project](https://dev.to/tdaw/planning-using-satellite-features-in-remix-blues-stack-server-1k1f)                  |                                 |
-| Eakampreet Singh       |                  |                                 |
+| Eakampreet Singh       | [Starchart: Picking a project area](https://dev.to/eakam/starchart-picking-a-project-area-2hn) | [PR Review - Telescope prisma update](https://github.com/Seneca-CDOT/telescope/pull/3788) |
 | Tymur Levtsun          |                  |                                 |
 
 ## Week 3
