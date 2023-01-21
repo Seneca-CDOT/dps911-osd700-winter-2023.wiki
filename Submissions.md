@@ -17,7 +17,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
-| Stefan Frunza          |                  |                                 |
+| Stefan Frunza          |     [Choosing a path](https://dev.to/sfrunza13/choosing-a-path-16b6)                |                                 |
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      | [Post](https://dev.to/dadolhay/week-2-my-part-in-the-project-556i) |                                 |
 | Wonkeun No             | [Initiating a Team Project Creating Domains for Seneca Student](https://dev.to/genne23v/initiating-a-team-project-creating-domains-for-student-cdo)                 |                                 |
@@ -30,7 +30,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
-| Stefan Frunza          |   https://dev.to/sfrunza13/choosing-a-path-16b6               |                                 |
+| Stefan Frunza          |              |                                 |
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      |                  |                                 |
 | Wonkeun No             |                  |                                 |
