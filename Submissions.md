@@ -18,7 +18,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
 | Stefan Frunza          |     [Choosing a path](https://dev.to/sfrunza13/choosing-a-path-16b6)                |                                 |
-| Mario Leonardo         |                  |                                 |
+| Mario Leonardo         | [Starchart: Choosing a tehcnology](https://dev.to/ririio/starchart-choosing-chakra-3hie)                |                                 |
 | Denes Adam Dolhay      | [Post](https://dev.to/dadolhay/week-2-my-part-in-the-project-556i) |                                 |
 | Wonkeun No             | [Initiating a Team Project Creating Domains for Seneca Student](https://dev.to/genne23v/initiating-a-team-project-creating-domains-for-student-cdo)                 |                                 |
 | Chen-Yuan Chu          | [Charting the Starchart](https://dev.to/cychu42/charting-the-starchart-2lkm) |                                 |
