@@ -61,7 +61,7 @@ Each week two students will play the role of Sheriff (see [[How to be a Sherrif]
 | 8 - Feb 20  | Planning 0.6, Release 0.5  | Release 3.6     | 1-Eakam, 2-Mario, Backup-Stefan |
 | 9 - Mar 13  | Planning 0.7, Release 0.6  | Release 3.7     | 1-Stefan, 2-Mario, Backup-Taimoor |
 | 10 - Mar 20 | Planning 0.8, Release 0.7  | Release 3.8     | 1-Stefan, 2-Eakam, Backup-TBD |
-| 11 - Mar 27 | Planning 0.9, Release 0.8  | Release 3.9     | 1-TBD, 2-TBD, Backup-TBD |
+| 11 - Mar 27 | Planning 0.9, Release 0.8  | Release 3.9     | 1-TBD, 2-Won, Backup-TBD |
 | 12 - Apr 3  | Planning 1.0a, Release 0.9 | Release 4.0a    | 1-TBD, 2-TBD, Backup-Eakam |
 | 13 - Apr 10 | Release 1.0a               | Release 4.0     | 1-TBD, 2-TBD, Backup-TBD |
 | 14 - Apr 17 | Release 1.0                |                 | 1-TBD, 2-TBD, Backup-TBD |
