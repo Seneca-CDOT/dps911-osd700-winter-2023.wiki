@@ -24,7 +24,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Chen-Yuan Chu          | [Charting the Starchart](https://dev.to/cychu42/charting-the-starchart-2lkm) |                                 |
 | Taimoor Dawami         |[Planning: Using Satellite in Remix Blues-Stack Project](https://dev.to/tdaw/planning-using-satellite-features-in-remix-blues-stack-server-1k1f)                  |                                 |
 | Eakampreet Singh       | [Starchart: Picking a project area](https://dev.to/eakam/starchart-picking-a-project-area-2hn) | [PR Review - Telescope prisma update](https://github.com/Seneca-CDOT/telescope/pull/3788) |
-| Tymur Levtsun          |                  |                                 |
+| Tymur Levtsun          |  [Choosing my way in Starchart](https://dev.to/myrfion/choosing-my-way-in-starchart-4jfh)                |                                 |
 
 ## Week 3
 
