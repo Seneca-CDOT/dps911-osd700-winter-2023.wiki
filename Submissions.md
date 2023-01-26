@@ -33,7 +33,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Stefan Frunza          |              |                                 |
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      |                  |                                 |
-| Wonkeun No             |                  |                                 |
+| Wonkeun No             | [Create Domains Using Route 53 SDK](https://dev.to/genne23v/create-domains-using-route-53-sdk-2a8h)                 |                                 |
 | Chen-Yuan Chu          |                  |                                 |
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
