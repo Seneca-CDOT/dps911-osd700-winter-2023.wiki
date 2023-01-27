@@ -31,7 +31,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
 | Stefan Frunza          |              |                                 |
-| Mario Leonardo         |                  |                                 |
+| Mario Leonardo         | [Project Planning](https://dev.to/ririio/project-discussion-2dc5)                 |                                 |
 | Denes Adam Dolhay      |                  |                                 |
 | Wonkeun No             | [Create Domains Using Route 53 SDK](https://dev.to/genne23v/create-domains-using-route-53-sdk-2a8h)                 |                                 |
 | Chen-Yuan Chu          |                  |                                 |
