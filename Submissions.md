@@ -35,7 +35,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Denes Adam Dolhay      |                  |                                 |
 | Wonkeun No             | [Create Domains Using Route 53 SDK](https://dev.to/genne23v/create-domains-using-route-53-sdk-2a8h)                 |                                 |
 | Chen-Yuan Chu          |                  |                                 |
-| Taimoor Dawami         |                  |                                 |
+| Taimoor Dawami         | [Small Contributions to Starchart](https://dev.to/tdaw/small-contributions-to-starchart-5bj)                 |  [PR Review](https://github.com/Seneca-CDOT/starchart/pull/39)                               |
 | Eakampreet Singh       |                  |                                 |
 | Tymur Levtsun          | [First contributions](https://dev.to/myrfion/first-contributions-c9g)                 | [UI](https://www.figma.com/file/XAcnMIC1y4qumWinSalHI9/Starchart-UI?node-id=2105%3A2109&t=w4LYaSLX7CLNLfT8-1), [PR #1 Review](https://github.com/Seneca-CDOT/starchart/pull/38), [PR #2 Review](https://github.com/Seneca-CDOT/starchart/pull/39)                              |
 
