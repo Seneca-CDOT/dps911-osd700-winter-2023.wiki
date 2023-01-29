@@ -70,5 +70,5 @@ Each week two students will play the role of Sheriff (see [[How to be a Sherrif]
 
 1. [[How to Review Pull Requests]]
 2. [[How to Run a Triage Meeting]]
-3. [[How to be a Sherrif]]
+3. [[How to be a Sheriff]]
 4. [[How to File Useful GitHub Issues]]
