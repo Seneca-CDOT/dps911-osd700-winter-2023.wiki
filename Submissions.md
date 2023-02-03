@@ -47,7 +47,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      |                  |                                 |
 | Wonkeun No             |                  |                                 |
-| Chen-Yuan Chu          |                  |                                 |
+| Chen-Yuan Chu          |                  | [Initial schema](https://github.com/Seneca-CDOT/starchart/pull/79)      |
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
 | Tymur Levtsun          |                  |                                 |
