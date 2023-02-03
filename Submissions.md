@@ -46,7 +46,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Stefan Frunza          |                  |                                 |
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      |                  |                                 |
-| Wonkeun No             |                  |                                 |
+| Wonkeun No             | [Lesson Learn From Code Review](https://dev.to/genne23v/lesson-learned-from-code-review-2ig2) | [Add dns lib to app with tests](https://github.com/Seneca-CDOT/starchart/pull/61) |
 | Chen-Yuan Chu          |                  | [Initial schema](https://github.com/Seneca-CDOT/starchart/pull/79), [Review #1](https://github.com/Seneca-CDOT/starchart/pull/73), [Review #2](https://github.com/Seneca-CDOT/starchart/issues/63)       |
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
