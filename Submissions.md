@@ -32,7 +32,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |------------------------|------------------|---------------------------------|
 | Stefan Frunza          | [Breaking Telescope :(](https://dev.to/sfrunza13/breaking-telescope-42k9)             |                                 |
 | Mario Leonardo         | [Project Planning](https://dev.to/ririio/project-discussion-2dc5)                 |                                 |
-| Denes Adam Dolhay      |                  |                                 |
+| Denes Adam Dolhay      | [Let's encrypt dive](https://dev.to/dadolhay/week-3-lets-encrypt-4i38) |                                 |
 | Wonkeun No             | [Create Domains Using Route 53 SDK](https://dev.to/genne23v/create-domains-using-route-53-sdk-2a8h)                 |                                 |
 | Chen-Yuan Chu          | [Starchart: Planning Toward Release 0.1](https://dev.to/cychu42/starchart-plan-for-release-01-26ba) |                                 |
 | Taimoor Dawami         | [Small Contributions to Starchart](https://dev.to/tdaw/small-contributions-to-starchart-5bj)                 |  [PR Review](https://github.com/Seneca-CDOT/starchart/pull/39)                               |
