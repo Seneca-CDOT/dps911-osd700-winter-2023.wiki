@@ -50,7 +50,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Chen-Yuan Chu          | [Startchart: Prisma Schema](https://dev.to/cychu42/startchart-prisma-schema-4i6d) | [Initial schema](https://github.com/Seneca-CDOT/starchart/pull/79), [Review #1](https://github.com/Seneca-CDOT/starchart/pull/73), [Review #2](https://github.com/Seneca-CDOT/starchart/issues/63)       |
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
-| Tymur Levtsun          |                  |                                 |
+| Tymur Levtsun          | [Starchart: Designing And Theming](https://dev.to/myrfion/starchart-designing-and-theming-1da0)                 | [Chakra Theme init](https://github.com/Seneca-CDOT/starchart/pull/100)                                |
 
 ## Week 5
 
