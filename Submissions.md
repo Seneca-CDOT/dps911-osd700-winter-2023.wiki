@@ -49,7 +49,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Wonkeun No             | [Lesson Learn From Code Review](https://dev.to/genne23v/lesson-learned-from-code-review-2ig2) | [Add dns lib to app with tests](https://github.com/Seneca-CDOT/starchart/pull/61) |
 | Chen-Yuan Chu          | [Startchart: Prisma Schema](https://dev.to/cychu42/startchart-prisma-schema-4i6d) | [Initial schema](https://github.com/Seneca-CDOT/starchart/pull/79), [Review #1](https://github.com/Seneca-CDOT/starchart/pull/73), [Review #2](https://github.com/Seneca-CDOT/starchart/issues/63)       |
 | Taimoor Dawami         |                  |                                 |
-| Eakampreet Singh       |                  |                                 |
+| Eakampreet Singh       | [Starchart: Playwright and Chakra UI Setup](https://dev.to/eakam/starchart-playwright-and-chakra-ui-1ib) | [Setup Chakra UI](https://github.com/Seneca-CDOT/starchart/pull/75), [Add Playwright](https://github.com/Seneca-CDOT/starchart/pull/85) |
 | Tymur Levtsun          | [Starchart: Designing And Theming](https://dev.to/myrfion/starchart-designing-and-theming-1da0)                 | [Chakra Theme init](https://github.com/Seneca-CDOT/starchart/pull/100)                                |
 
 ## Week 5
