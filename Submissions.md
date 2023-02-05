@@ -43,7 +43,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
-| Stefan Frunza          |   https://dev.to/sfrunza13/remixing-the-blues-12dp               |           [88](https://github.com/Seneca-CDOT/starchart/pull/88) [124](https://github.com/Seneca-CDOT/starchart/pull/124)                      |
+| Stefan Frunza          |   https://dev.to/sfrunza13/remixing-the-blues-12dp               |           [88](https://github.com/Seneca-CDOT/starchart/pull/88), [124](https://github.com/Seneca-CDOT/starchart/pull/124)                      |
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      | [Week in a nutshell](https://dev.to/dadolhay/week-4-creating-an-order-eb7) | [LE1](https://github.com/Seneca-CDOT/starchart/pull/78), [LE2](https://github.com/Seneca-CDOT/starchart/pull/92), [Eslint](https://github.com/Seneca-CDOT/starchart/pull/118) |
 | Wonkeun No             | [Lesson Learn From Code Review](https://dev.to/genne23v/lesson-learned-from-code-review-2ig2) | [Add dns lib to app with tests](https://github.com/Seneca-CDOT/starchart/pull/61) |
