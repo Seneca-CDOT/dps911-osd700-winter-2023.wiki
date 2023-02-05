@@ -45,7 +45,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |------------------------|------------------|---------------------------------|
 | Stefan Frunza          |                  |                                 |
 | Mario Leonardo         |                  |                                 |
-| Denes Adam Dolhay      | [Week in a nutshell](https://dev.to/dadolhay/week-4-creating-an-order-eb7) |                                 |
+| Denes Adam Dolhay      | [Week in a nutshell](https://dev.to/dadolhay/week-4-creating-an-order-eb7) | [LE 1](https://github.com/Seneca-CDOT/starchart/pull/78) [LE2](https://github.com/Seneca-CDOT/starchart/pull/92) [Eslint](https://github.com/Seneca-CDOT/starchart/pull/118) |
 | Wonkeun No             | [Lesson Learn From Code Review](https://dev.to/genne23v/lesson-learned-from-code-review-2ig2) | [Add dns lib to app with tests](https://github.com/Seneca-CDOT/starchart/pull/61) |
 | Chen-Yuan Chu          | [Startchart: Prisma Schema](https://dev.to/cychu42/startchart-prisma-schema-4i6d) | [Initial schema](https://github.com/Seneca-CDOT/starchart/pull/79), [Review #1](https://github.com/Seneca-CDOT/starchart/pull/73), [Review #2](https://github.com/Seneca-CDOT/starchart/issues/63)       |
 | Taimoor Dawami         |                  |                                 |
