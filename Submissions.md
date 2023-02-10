@@ -58,7 +58,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |------------------------|------------------|---------------------------------|
 | Stefan Frunza          |                  |                                 |
 | Mario Leonardo         |                  |                                 |
-| Denes Adam Dolhay      |                  | [20](https://github.com/Seneca-CDOT/starchart/issues/20), [21](https://github.com/Seneca-CDOT/starchart/issues/21) |
+| Denes Adam Dolhay      | [Code architecture and ACME processes](https://dev.to/dadolhay/week-5-continuing-with-acme-integration-1l3e) | [20](https://github.com/Seneca-CDOT/starchart/issues/20), [21](https://github.com/Seneca-CDOT/starchart/issues/21) |
 | Wonkeun No             |                  |                                 |
 | Chen-Yuan Chu          |                  |                                 |
 | Taimoor Dawami         |                  |                                 |
