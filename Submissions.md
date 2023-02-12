@@ -62,7 +62,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Wonkeun No             | [Useful JavaScript / TypeScript Techniques](https://dev.to/genne23v/using-import-export-in-javascript-1dlg) | [Add interface to DNS and DB](https://github.com/Seneca-CDOT/starchart/pull/162) |
 | Chen-Yuan Chu          | [Starchart: Seeding](https://dev.to/cychu42/starchart-seeding-2ofk) | [PR#160](https://github.com/Seneca-CDOT/starchart/pull/160)             |
 | Taimoor Dawami         |                  |                                 |
-| Eakampreet Singh       |                  |                                 |
+| Eakampreet Singh       | [Starchart: Remix routes setup](https://dev.to/eakam/starchart-remix-routes-setup-1jik) | [#156 - Skeleton routes](https://github.com/Seneca-CDOT/starchart/pull/156), [#165 - move tests into one folder](https://github.com/Seneca-CDOT/starchart/pull/165) |
 | Tymur Levtsun          | [Week 5: Certificate design and Domains Coding ](https://dev.to/myrfion/continue-working-on-start-chart-design-56c6)                |  [PR](https://github.com/Seneca-CDOT/starchart/pull/181), [Code review](https://github.com/Seneca-CDOT/starchart/pull/166), [Certificate page UI design](https://www.figma.com/file/XAcnMIC1y4qumWinSalHI9/Starchart-UI?node-id=2175%3A3569&t=TVPUz2x893QGiXfI-1)                               |
 
 ## Week 6
