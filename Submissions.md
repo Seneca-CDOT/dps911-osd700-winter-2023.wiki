@@ -56,7 +56,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
-| Stefan Frunza          |                  |                                 |
+| Stefan Frunza          |  [Local IDP](https://dev.to/sfrunza13/local-idp-4h7c)                |    [174](https://github.com/Seneca-CDOT/starchart/pull/174)                             |
 | Mario Leonardo         | [Working with Chakra](https://dev.to/ririio/working-with-chakra-4bl9)                |     [Header & Login - UI Implementation ](https://github.com/Seneca-CDOT/starchart/pull/166)                            |
 | Denes Adam Dolhay      | [Code architecture and ACME processes](https://dev.to/dadolhay/week-5-continuing-with-acme-integration-1l3e) | [20](https://github.com/Seneca-CDOT/starchart/issues/20), [21](https://github.com/Seneca-CDOT/starchart/issues/21) |
 | Wonkeun No             | [Useful JavaScript / TypeScript Techniques](https://dev.to/genne23v/using-import-export-in-javascript-1dlg) | [Add interface to DNS and DB](https://github.com/Seneca-CDOT/starchart/pull/162) |
