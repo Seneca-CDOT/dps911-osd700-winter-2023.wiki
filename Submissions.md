@@ -71,7 +71,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |------------------------|------------------|---------------------------------|
 | Stefan Frunza          |                  |                                 |
 | Mario Leonardo         |                  |                                 |
-| Denes Adam Dolhay      |                  |                                 |
+| Denes Adam Dolhay      |                  | [215](https://github.com/DevelopingSpace/starchart/issues/215), [167](https://github.com/DevelopingSpace/starchart/issues/167)                                |
 | Wonkeun No             |                  |                                 |
 | Chen-Yuan Chu          |                  |                                 |
 | Taimoor Dawami         |                  |                                 |
