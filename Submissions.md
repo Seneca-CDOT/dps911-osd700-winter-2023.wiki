@@ -73,7 +73,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      | [Multi-step queues](https://dev.to/dadolhay/week-6-multi-step-queues-3cb4) | [215](https://github.com/DevelopingSpace/starchart/issues/215), [167](https://github.com/DevelopingSpace/starchart/issues/167)                                |
 | Wonkeun No             |                  | [Domain name validation](https://github.com/DevelopingSpace/starchart/pull/233) |
-| Chen-Yuan Chu          |                  |                                 |
+| Chen-Yuan Chu          |  | [PR#201](https://github.com/DevelopingSpace/starchart/pull/201) |
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
 | Tymur Levtsun          |                  |                                 |
