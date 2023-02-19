@@ -70,7 +70,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
 | Stefan Frunza          |                  |                                 |
-| Mario Leonardo         |                  |                                 |
+| Mario Leonardo         | [Working with the Basics](https://dev.to/ririio/working-with-the-basics-44ge) | [212](https://github.com/DevelopingSpace/starchart/pull/212)                          |
 | Denes Adam Dolhay      | [Multi-step queues](https://dev.to/dadolhay/week-6-multi-step-queues-3cb4) | [215](https://github.com/DevelopingSpace/starchart/issues/215), [167](https://github.com/DevelopingSpace/starchart/issues/167)                                |
 | Wonkeun No             | [Useful Regex For Web Developers](https://dev.to/genne23v/useful-regex-for-web-developer-58i0) | [Domain name validation](https://github.com/DevelopingSpace/starchart/pull/233) |
 | Chen-Yuan Chu          |[Schema Tweak and CRUD Operations](https://dev.to/cychu42/starchart-schema-tweak-and-crud-operation-1hl2) | [PR#201](https://github.com/DevelopingSpace/starchart/pull/201) [PR#228](https://github.com/DevelopingSpace/starchart/pull/228) |
