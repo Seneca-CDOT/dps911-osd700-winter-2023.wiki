@@ -69,7 +69,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
-| Stefan Frunza          |                  |                                 |
+| Stefan Frunza          |  [Failing Forward](https://dev.to/sfrunza13/failing-forward-oj9)                | Not quite completed [236](https://github.com/DevelopingSpace/starchart/pull/236)                                |
 | Mario Leonardo         | [Working with the Basics](https://dev.to/ririio/working-with-the-basics-44ge) | [212](https://github.com/DevelopingSpace/starchart/pull/212)                          |
 | Denes Adam Dolhay      | [Multi-step queues](https://dev.to/dadolhay/week-6-multi-step-queues-3cb4) | [215](https://github.com/DevelopingSpace/starchart/issues/215), [167](https://github.com/DevelopingSpace/starchart/issues/167)                                |
 | Wonkeun No             | [Useful Regex For Web Developers](https://dev.to/genne23v/useful-regex-for-web-developer-58i0) | [Domain name validation](https://github.com/DevelopingSpace/starchart/pull/233) |
