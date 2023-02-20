@@ -75,7 +75,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Wonkeun No             | [Useful Regex For Web Developers](https://dev.to/genne23v/useful-regex-for-web-developer-58i0) | [Domain name validation](https://github.com/DevelopingSpace/starchart/pull/233) |
 | Chen-Yuan Chu          |[Schema Tweak and CRUD Operations](https://dev.to/cychu42/starchart-schema-tweak-and-crud-operation-1hl2) | [PR#201](https://github.com/DevelopingSpace/starchart/pull/201) [PR#228](https://github.com/DevelopingSpace/starchart/pull/228) |
 | Taimoor Dawami         |                  |                                 |
-| Eakampreet Singh       |                  |                                 |
+| Eakampreet Singh       | [Starchart: Record Creation Page](https://dev.to/eakam/starchart-record-creation-page-39l2) | [(In Progress) 243](https://github.com/DevelopingSpace/starchart/pull/243) |
 | Tymur Levtsun          | [Week 6: Time to load some data](https://dev.to/myrfion/week-6-time-to-load-some-data-3i2m) | [PR 1](https://github.com/DevelopingSpace/starchart/pull/207) [PR 2](https://github.com/DevelopingSpace/starchart/pull/242)                                 |
 
 ## Week 7
