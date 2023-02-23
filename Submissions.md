@@ -84,7 +84,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |------------------------|------------------|---------------------------------|
 | Stefan Frunza          |                  |                                 |
 | Mario Leonardo         |                  |                                 |
-| Denes Adam Dolhay      |                  |                                 |
+| Denes Adam Dolhay      | [Cert generation, step 1](https://dev.to/dadolhay/week-7-first-stage-cert-order-6i6) | [255](https://github.com/DevelopingSpace/starchart/pull/255) |
 | Wonkeun No             |                  |                                 |
 | Chen-Yuan Chu          |                  |                                 |
 | Taimoor Dawami         |                  |                                 |
