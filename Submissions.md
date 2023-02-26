@@ -83,7 +83,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
 | Stefan Frunza          |                  |                                 |
-| Mario Leonardo         |                  |                                 |
+| Mario Leonardo         | [Being Organized](https://dev.to/ririio/be-more-organized-3nph)                 |   [256](https://github.com/DevelopingSpace/starchart/pull/256), [232](https://github.com/DevelopingSpace/starchart/pull/232)                          |
 | Denes Adam Dolhay      | [Cert generation, step 1](https://dev.to/dadolhay/week-7-first-stage-cert-order-6i6) | [255](https://github.com/DevelopingSpace/starchart/pull/255) |
 | Wonkeun No             |                  |                                 |
 | Chen-Yuan Chu          | [Starchart: Mocking A Database Part 1](https://dev.to/cychu42/starchart-mocking-a-database-part-1-2kg2) | [PR#273](https://github.com/DevelopingSpace/starchart/pull/273) |
