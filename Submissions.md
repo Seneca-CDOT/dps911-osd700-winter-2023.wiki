@@ -89,7 +89,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Chen-Yuan Chu          | [Starchart: Mocking A Database Part 1](https://dev.to/cychu42/starchart-mocking-a-database-part-1-2kg2) | [PR#273](https://github.com/DevelopingSpace/starchart/pull/273) |
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
-| Tymur Levtsun          |                  |                                 |
+| Tymur Levtsun          | [Week 7: Doing some small and big things](https://dev.to/myrfion/week-7-doing-some-small-and-big-things-43a4)                 | [PR1](https://github.com/DevelopingSpace/starchart/pull/242), [PR2](https://github.com/DevelopingSpace/starchart/pull/276)                                |
 
 ## Week 8
 
