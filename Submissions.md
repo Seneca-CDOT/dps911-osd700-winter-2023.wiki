@@ -82,7 +82,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
-| Stefan Frunza          |                  |                                 |
+| Stefan Frunza          |  [Landing SSO](https://dev.to/sfrunza13/landing-sso-1jnf)                |     [236](https://github.com/DevelopingSpace/starchart/pull/236)                           |
 | Mario Leonardo         | [Being Organized](https://dev.to/ririio/be-more-organized-3nph)                 |   [256](https://github.com/DevelopingSpace/starchart/pull/256), [232](https://github.com/DevelopingSpace/starchart/pull/232)                          |
 | Denes Adam Dolhay      | [Cert generation, step 1](https://dev.to/dadolhay/week-7-first-stage-cert-order-6i6) | [255](https://github.com/DevelopingSpace/starchart/pull/255) |
 | Wonkeun No             | [Create a BullMQ workflow](https://dev.to/genne23v/create-a-bullmq-workflow-1e3o) | [Add dns work flow](https://github.com/DevelopingSpace/starchart/pull/274) |
