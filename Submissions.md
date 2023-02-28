@@ -87,7 +87,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Denes Adam Dolhay      | [Cert generation, step 1](https://dev.to/dadolhay/week-7-first-stage-cert-order-6i6) | [255](https://github.com/DevelopingSpace/starchart/pull/255) |
 | Wonkeun No             | [Create a BullMQ workflow](https://dev.to/genne23v/create-a-bullmq-workflow-1e3o) | [Add dns work flow](https://github.com/DevelopingSpace/starchart/pull/274) |
 | Chen-Yuan Chu          | [Starchart: Mocking A Database Part 1](https://dev.to/cychu42/starchart-mocking-a-database-part-1-2kg2) | [PR#273](https://github.com/DevelopingSpace/starchart/pull/273) |
-| Taimoor Dawami         |                  |                                 |
+| Taimoor Dawami         |  [OSD700: Working with BullMQ Worker/Queues](https://dev.to/tdaw/osd700-working-with-bullmq-workerqueues-32hd)                 | [PR #268](https://github.com/DevelopingSpace/starchart/pull/268), [PR #250](https://github.com/DevelopingSpace/starchart/pull/250), [Code Review](https://github.com/DevelopingSpace/starchart/pull/243#discussion_r1111480767)                           |
 | Eakampreet Singh       |                  |                                 |
 | Tymur Levtsun          | [Week 7: Doing some small and big things](https://dev.to/myrfion/week-7-doing-some-small-and-big-things-43a4)                 | [PR1](https://github.com/DevelopingSpace/starchart/pull/242), [PR2](https://github.com/DevelopingSpace/starchart/pull/276)                                |
 
