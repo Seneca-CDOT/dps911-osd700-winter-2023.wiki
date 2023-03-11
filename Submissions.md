@@ -98,7 +98,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Stefan Frunza          |                  |                                 |
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      |                  |                                 |
-| Wonkeun No             |                  | [Add generic DNS workflow](https://github.com/DevelopingSpace/starchart/pull/289) |
+| Wonkeun No             | [JavaScript and TypeScript ORM Prisma](https://dev.to/genne23v/javascript-typescript-orm-prisma-5hg4) | [Add generic DNS workflow](https://github.com/DevelopingSpace/starchart/pull/289) |
 | Chen-Yuan Chu          |                  |                                 |
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
