@@ -96,7 +96,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
 | Stefan Frunza          |                  |                                 |
-| Mario Leonardo         |                  |                                 |
+| Mario Leonardo         | [Week 8](https://dev.to/ririio/its-not-wrong-to-ask-408l)                 | [310](https://github.com/DevelopingSpace/starchart/pull/310)                                |
 | Denes Adam Dolhay      | [DNS verification, step 2](https://dev.to/dadolhay/week-8-second-stage-challenge-dns-verificetion-5d6p) | [305](https://github.com/DevelopingSpace/starchart/pull/305)|
 | Wonkeun No             | [JavaScript and TypeScript ORM Prisma](https://dev.to/genne23v/javascript-typescript-orm-prisma-5hg4) | [Add generic DNS workflow](https://github.com/DevelopingSpace/starchart/pull/289) |
 | Chen-Yuan Chu          | [Starchart: Matching Database With SAML Claims](https://dev.to/cychu42/starchart-matching-database-with-saml-claims-1mki) |   [PR#307](https://github.com/DevelopingSpace/starchart/pull/307)  |
