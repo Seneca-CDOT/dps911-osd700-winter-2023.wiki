@@ -100,7 +100,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Denes Adam Dolhay      | [DNS verification, step 2](https://dev.to/dadolhay/week-8-second-stage-challenge-dns-verificetion-5d6p) | [305](https://github.com/DevelopingSpace/starchart/pull/305)|
 | Wonkeun No             | [JavaScript and TypeScript ORM Prisma](https://dev.to/genne23v/javascript-typescript-orm-prisma-5hg4) | [Add generic DNS workflow](https://github.com/DevelopingSpace/starchart/pull/289) |
 | Chen-Yuan Chu          | [Starchart: Matching Database With SAML Claims](https://dev.to/cychu42/starchart-matching-database-with-saml-claims-1mki) |   [PR#307](https://github.com/DevelopingSpace/starchart/pull/307)  |
-| Taimoor Dawami         |                  |                                 |
+| Taimoor Dawami         | [OSD700: Working with BullMQ Worker/Queues (cont'd)](https://dev.to/tdaw/osd700-working-with-bullmq-workerqueues-contd-14j9)                 |   [PR 268](https://github.com/DevelopingSpace/starchart/pull/268), [PR 322](https://github.com/DevelopingSpace/starchart/pull/322)                             |
 | Eakampreet Singh       |                  |                                 |
 | Tymur Levtsun          |                  |                                 |
 
