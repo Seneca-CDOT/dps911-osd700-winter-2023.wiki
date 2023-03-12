@@ -102,7 +102,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Chen-Yuan Chu          | [Starchart: Matching Database With SAML Claims](https://dev.to/cychu42/starchart-matching-database-with-saml-claims-1mki) |   [PR#307](https://github.com/DevelopingSpace/starchart/pull/307)  |
 | Taimoor Dawami         | [OSD700: Working with BullMQ Worker/Queues (cont'd)](https://dev.to/tdaw/osd700-working-with-bullmq-workerqueues-contd-14j9)                 |   [PR 268](https://github.com/DevelopingSpace/starchart/pull/268), [PR 322](https://github.com/DevelopingSpace/starchart/pull/322)                             |
 | Eakampreet Singh       |                  |                                 |
-| Tymur Levtsun          |                  |                                 |
+| Tymur Levtsun          | [Week 8](https://dev.to/myrfion/week-8-admin-page-design-and-records-server-integration-2k40)                  | Admin figma design, [PR324](https://github.com/DevelopingSpace/starchart/pull/324)                                 |
 
 ## Week 9
 
