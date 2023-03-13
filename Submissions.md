@@ -101,7 +101,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Wonkeun No             | [JavaScript and TypeScript ORM Prisma](https://dev.to/genne23v/javascript-typescript-orm-prisma-5hg4) | [Add generic DNS workflow](https://github.com/DevelopingSpace/starchart/pull/289) |
 | Chen-Yuan Chu          | [Starchart: Matching Database With SAML Claims](https://dev.to/cychu42/starchart-matching-database-with-saml-claims-1mki) |   [PR#307](https://github.com/DevelopingSpace/starchart/pull/307)  |
 | Taimoor Dawami         | [OSD700: Working with BullMQ Worker/Queues (cont'd)](https://dev.to/tdaw/osd700-working-with-bullmq-workerqueues-contd-14j9)                 |   [PR 268](https://github.com/DevelopingSpace/starchart/pull/268), [PR 322](https://github.com/DevelopingSpace/starchart/pull/322)                             |
-| Eakampreet Singh       |                  |                                 |
+| Eakampreet Singh       | [Starchart: Shared sessions in Playwright](https://dev.to/eakam/starchart-shared-sessions-in-playwright-2034)| [313](https://github.com/DevelopingSpace/starchart/pull/313), [314](https://github.com/DevelopingSpace/starchart/pull/314), [329](https://github.com/DevelopingSpace/starchart/pull/329), [Playwright wiki page](https://github.com/DevelopingSpace/starchart/wiki/Playwright) update based on [295](https://github.com/DevelopingSpace/starchart/issues/295) (in progress) |
 | Tymur Levtsun          | [Week 8](https://dev.to/myrfion/week-8-admin-page-design-and-records-server-integration-2k40)                  | Admin figma design, [PR324](https://github.com/DevelopingSpace/starchart/pull/324)                                 |
 
 ## Week 9
