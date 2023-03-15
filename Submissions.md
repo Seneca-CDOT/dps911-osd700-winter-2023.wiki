@@ -112,7 +112,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      |                  |                                 |
 | Wonkeun No             |                  |                                 |
-| Chen-Yuan Chu          |                  |                                 |
+| Chen-Yuan Chu          |                  | [issue#81](https://github.com/DevelopingSpace/starchart/issues/81)  |
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
 | Tymur Levtsun          |                  |                                 |
