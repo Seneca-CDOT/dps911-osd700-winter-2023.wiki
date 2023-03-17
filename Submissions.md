@@ -111,7 +111,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Stefan Frunza          |                  |                                 |
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      |                  |                                 |
-| Wonkeun No             |                  |                                 |
+| Wonkeun No             |                  | [Refactor DNS module](https://github.com/DevelopingSpace/starchart/pull/349) |
 | Chen-Yuan Chu          |                  | [issue#81](https://github.com/DevelopingSpace/starchart/issues/81)  |
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
