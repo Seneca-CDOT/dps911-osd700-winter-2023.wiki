@@ -111,7 +111,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Stefan Frunza          |                  |                                 |
 | Mario Leonardo         | [Working with playwright](https://dev.to/ririio/working-with-playwright-1cge)                 |  [365](https://github.com/DevelopingSpace/starchart/pull/365)                             |
 | Denes Adam Dolhay      | [DNS verification, step 4](https://dev.to/dadolhay/week-9-third-stage-verifying-acme-challenges-mp8) | [358](https://github.com/DevelopingSpace/starchart/pull/358) |
-| Wonkeun No             |                  | [Refactor DNS module](https://github.com/DevelopingSpace/starchart/pull/349) |
+| Wonkeun No             | [Advaned types in Typescript](https://dev.to/genne23v/advanced-types-in-typescript-2281) | [Refactor DNS module](https://github.com/DevelopingSpace/starchart/pull/349) |
 | Chen-Yuan Chu          | [Starchart: "Mocking" A Database Part 2](https://dev.to/cychu42/starchart-mocking-a-database-part-2-2a88) | [issue#81](https://github.com/DevelopingSpace/starchart/issues/81) [PR#350](https://github.com/DevelopingSpace/starchart/pull/350) |
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
