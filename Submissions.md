@@ -108,7 +108,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
-| Stefan Frunza          |                  |                                 |
+| Stefan Frunza          |  [Logout stuff](https://dev.to/sfrunza13/reworking-slo-33ip)                |   [343](https://github.com/DevelopingSpace/starchart/pull/343), [356](https://github.com/DevelopingSpace/starchart/pull/356) ,  [366](https://github.com/DevelopingSpace/starchart/pull/366)                             |
 | Mario Leonardo         | [Working with playwright](https://dev.to/ririio/working-with-playwright-1cge)                 |  [365](https://github.com/DevelopingSpace/starchart/pull/365)                             |
 | Denes Adam Dolhay      | [DNS verification, step 4](https://dev.to/dadolhay/week-9-third-stage-verifying-acme-challenges-mp8) | [358](https://github.com/DevelopingSpace/starchart/pull/358) |
 | Wonkeun No             | [Advaned types in Typescript](https://dev.to/genne23v/advanced-types-in-typescript-2281) | [Refactor DNS module](https://github.com/DevelopingSpace/starchart/pull/349) |
