@@ -114,7 +114,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Wonkeun No             | [Advaned types in Typescript](https://dev.to/genne23v/advanced-types-in-typescript-2281) | [Refactor DNS module](https://github.com/DevelopingSpace/starchart/pull/349) |
 | Chen-Yuan Chu          | [Starchart: "Mocking" A Database Part 2](https://dev.to/cychu42/starchart-mocking-a-database-part-2-2a88) | [issue#81](https://github.com/DevelopingSpace/starchart/issues/81) [PR#350](https://github.com/DevelopingSpace/starchart/pull/350) |
 | Taimoor Dawami         |                  |                                 |
-| Eakampreet Singh       |                  |                                 |
+| Eakampreet Singh       | [Starchart: Playwright tests separation](https://dev.to/eakam/starchart-playwright-tests-separation-2ea3) | [340](https://github.com/DevelopingSpace/starchart/pull/340), [354](https://github.com/DevelopingSpace/starchart/pull/354), [367](https://github.com/DevelopingSpace/starchart/pull/367), [376](https://github.com/DevelopingSpace/starchart/pull/376) |
 | Tymur Levtsun          | [Week 9: record editing and other PR polishing](https://dev.to/myrfion/week-9-record-editing-and-other-pr-polishing-3b1g)                 | [324](https://github.com/DevelopingSpace/starchart/pull/324), [369](https://github.com/DevelopingSpace/starchart/pull/369), [383](https://github.com/DevelopingSpace/starchart/pull/383)                                |
 
 ## Week 10
