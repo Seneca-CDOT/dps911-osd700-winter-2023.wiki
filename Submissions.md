@@ -124,7 +124,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Stefan Frunza          |                  |                                 |
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      |                  | [414](https://github.com/DevelopingSpace/starchart/pull/414) |
-| Wonkeun No             |                  |                                 |
+| Wonkeun No             |                  | [384](https://github.com/DevelopingSpace/starchart/pull/384), [401](https://github.com/DevelopingSpace/starchart/pull/401), [417](https://github.com/DevelopingSpace/starchart/pull/417), [424](https://github.com/DevelopingSpace/starchart/pull/424) |
 | Chen-Yuan Chu          | [Starchart: 1,2,3, Testing!](https://dev.to/cychu42/starchart-123-testing-58f8) | [PR#415](https://github.com/DevelopingSpace/starchart/pull/415) |
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
