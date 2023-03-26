@@ -122,7 +122,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
 | Stefan Frunza          |                  |                                 |
-| Mario Leonardo         |                  |                                 |
+| Mario Leonardo         | [Starchart: Certificate back-end Integration](https://dev.to/ririio/starchart-certificate-back-end-integration-oa1)                 | [PR-434 (Not Merged)](https://github.com/DevelopingSpace/starchart/pull/434)                               |
 | Denes Adam Dolhay      | [Completing an order](https://dev.to/dadolhay/week-10-completing-an-order-333n) | [414](https://github.com/DevelopingSpace/starchart/pull/414) |
 | Wonkeun No             | [Managing work scope in software project](https://dev.to/genne23v/managing-work-scope-in-software-project-5eic) | [384](https://github.com/DevelopingSpace/starchart/pull/384), [401](https://github.com/DevelopingSpace/starchart/pull/401), [417](https://github.com/DevelopingSpace/starchart/pull/417), [424](https://github.com/DevelopingSpace/starchart/pull/424) |
 | Chen-Yuan Chu          | [Starchart: 1,2,3, Testing!](https://dev.to/cychu42/starchart-123-testing-58f8) | [PR#415](https://github.com/DevelopingSpace/starchart/pull/415) |
