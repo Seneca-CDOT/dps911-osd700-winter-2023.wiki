@@ -127,7 +127,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Wonkeun No             | [Managing work scope in software project](https://dev.to/genne23v/managing-work-scope-in-software-project-5eic) | [384](https://github.com/DevelopingSpace/starchart/pull/384), [401](https://github.com/DevelopingSpace/starchart/pull/401), [417](https://github.com/DevelopingSpace/starchart/pull/417), [424](https://github.com/DevelopingSpace/starchart/pull/424) |
 | Chen-Yuan Chu          | [Starchart: 1,2,3, Testing!](https://dev.to/cychu42/starchart-123-testing-58f8) | [PR#415](https://github.com/DevelopingSpace/starchart/pull/415) |
 | Taimoor Dawami         |  [Programming roadblocks](https://dev.to/tdaw/programming-roadblocks-3ol8)                |   [PR 412](https://github.com/DevelopingSpace/starchart/pull/412), [PR 397](https://github.com/DevelopingSpace/starchart/pull/397)                              |
-| Eakampreet Singh       |                  |                                 |
+| Eakampreet Singh       | [Starchart: Milestone 0.7](https://dev.to/eakam/starchart-milestone-07-2m1f) | [398](https://github.com/DevelopingSpace/starchart/pull/398), [410](https://github.com/DevelopingSpace/starchart/pull/410), [429](https://github.com/DevelopingSpace/starchart/pull/429), [431](https://github.com/DevelopingSpace/starchart/pull/431), [430](https://github.com/DevelopingSpace/starchart/pull/430) |
 | Tymur Levtsun          |                  |                                 |
 
 ## Week 11
