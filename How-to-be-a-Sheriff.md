@@ -37,6 +37,6 @@ For how to manage releases, GitHub has [excellent documentation](https://docs.gi
 
 To increment project version for a release, you can use CLI command [`npm version`](https://docs.npmjs.com/cli/v8/commands/npm-version) in the project directory.
 
-For example, assuming you have initialized npm and git, `npm version 0.8.0 -m "sample commit"` will create a new commit with the commit message `sample commit` by `-m` option, and this new commit also has a tag `v0.8.0`, which you can use to creating a release.
+For example, assuming you have initialized npm and git, `npm version 0.8.0 -m "sample commit"` will change the version in `package.json` and create a new commit with the commit message `sample commit` by `-m` option. This new commit will have a tag `v0.8.0`, which you can use for creating a release.
 
 NOTE: locally created tags don't exist on GitHub repo unless you push them. To push the commit with the tag, you can `push` with `--tags` flag, such as `git push origin main --tags`. For more information on tags, see [here](https://git-scm.com/book/en/v2/Git-Basics-Tagging).
