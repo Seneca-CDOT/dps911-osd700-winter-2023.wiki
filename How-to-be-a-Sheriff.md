@@ -29,3 +29,14 @@ The single most important responsibility of a Sheriff is to be available to the 
 If something goes wrong, the Sheriff is the one to call on first. Sheriffs should know what's landed recently, and what's about to land, and can talk about the state of the tree at any point.
 
 Sheriffs are encouraged to change their Slack name to add "-Sheriff", so that devs can quickly find them when needed.  They can also pin communication to the Slack channel, indicating who is on-call.
+
+## Creating Releases
+
+Sheriffs create a release in our GitHub repo at the end of a milestone for the project.
+For how to manage releases, GitHub has [excellent documentation](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository) on how to manage releases, including creating one.
+
+To increment project version for a release, you can use CLI command [`npm version`](https://docs.npmjs.com/cli/v8/commands/npm-version) in the project directory.
+
+For example, assuming you have initialized npm and git, `npm version 0.8.0 -m "sample commit"` will create a new commit with the commit message `sample commit` by `-m` option, and this new commit also has a tag `v0.8.0`, which you can use to creating a release.
+
+NOTE: locally created tags don't exist on GitHub repo unless you push them. To push the commit with the tag, you can `push` with `--tags` flag, such as `git push origin main --tags`. For more information on tags, see [here](https://git-scm.com/book/en/v2/Git-Basics-Tagging).
