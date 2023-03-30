@@ -175,7 +175,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |------------------------|------------------|---------------------------------|
 | Stefan Frunza          |                  |                                 |
 | Mario Leonardo         |                  |                                 |
-| Denes Adam Dolhay      |                  |                                 |
+| Denes Adam Dolhay      |                  | [465 - Reconciler TXT record handling](https://github.com/DevelopingSpace/starchart/pull/465) |
 | Wonkeun No             |                  |                                 |
 | Chen-Yuan Chu          |                  |                                 |
 | Taimoor Dawami         |                  |                                 |
