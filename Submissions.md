@@ -136,7 +136,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |------------------------|------------------|---------------------------------|
 | Stefan Frunza          |                  |                                 |
 | Mario Leonardo         |                  |                                 |
-| Denes Adam Dolhay      |                  | [479 - DNS cleanup](https://github.com/DevelopingSpace/starchart/pull/479) |
+| Denes Adam Dolhay      | [Removing outdated records](https://dev.to/dadolhay/removing-outdated-records-23am) | [479 - DNS cleanup](https://github.com/DevelopingSpace/starchart/pull/479) |
 | Wonkeun No             |                  |                                 |
 | Chen-Yuan Chu          |                  |                                 |
 | Taimoor Dawami         |                  |                                 |
