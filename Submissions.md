@@ -162,7 +162,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |------------------------|------------------|---------------------------------|
 | Stefan Frunza          |                  |                                 |
 | Mario Leonardo         |                  |                                 |
-| Denes Adam Dolhay      |                  | [447 - Reconciler queue](https://github.com/DevelopingSpace/starchart/pull/447) |
+| Denes Adam Dolhay      | [Reconciler queue](https://dev.to/dadolhay/the-reconciler-queue-36a6) | [447 - Reconciler queue](https://github.com/DevelopingSpace/starchart/pull/447) |
 | Wonkeun No             |                  |                                 |
 | Chen-Yuan Chu          |                  |                                 |
 | Taimoor Dawami         |                  |                                 |
