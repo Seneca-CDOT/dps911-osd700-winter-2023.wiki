@@ -137,7 +137,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Stefan Frunza          |                  |                                 |
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      | [Removing outdated records](https://dev.to/dadolhay/removing-outdated-records-23am) | [479 - DNS cleanup](https://github.com/DevelopingSpace/starchart/pull/479) |
-| Wonkeun No             | []() | [449](https://github.com/DevelopingSpace/starchart/pull/449), [452](https://github.com/DevelopingSpace/starchart/pull/452), [480](https://github.com/DevelopingSpace/starchart/pull/480) |
+| Wonkeun No             | [What is DNS Record?](https://dev.to/genne23v/what-is-dns-record-1cbk) | [449](https://github.com/DevelopingSpace/starchart/pull/449), [452](https://github.com/DevelopingSpace/starchart/pull/452), [480](https://github.com/DevelopingSpace/starchart/pull/480) |
 | Chen-Yuan Chu          | [Creating Releases And Returned Error](https://dev.to/cychu42/creating-releases-and-returned-error-ob4) | [Issue#392](https://github.com/DevelopingSpace/starchart/issues/392) [PR#483](https://github.com/DevelopingSpace/starchart/pull/483)|
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
