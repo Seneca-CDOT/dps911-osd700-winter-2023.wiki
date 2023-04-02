@@ -141,7 +141,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Chen-Yuan Chu          | [Creating Releases And Returned Error](https://dev.to/cychu42/creating-releases-and-returned-error-ob4) | [Issue#392](https://github.com/DevelopingSpace/starchart/issues/392) [PR#483](https://github.com/DevelopingSpace/starchart/pull/483)|
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
-| Tymur Levtsun          |                  |                                 |
+| Tymur Levtsun          | [Week 11](https://dev.to/myrfion/week-11-admin-and-sheriff-1ea6)                 |      [PR451](https://github.com/DevelopingSpace/starchart/pull/451)                           |
 
 ## Week 12
 
