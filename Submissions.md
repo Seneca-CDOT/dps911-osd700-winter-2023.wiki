@@ -135,7 +135,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
 | Stefan Frunza          |                  |                                 |
-| Mario Leonardo         |                  |                                 |
+| Mario Leonardo         | [Week 11](https://dev.to/ririio/where-laziness-is-destructive-15ha)  |  [454](https://github.com/DevelopingSpace/starchart/issues/454), [489](https://github.com/DevelopingSpace/starchart/pull/489), [492](https://github.com/DevelopingSpace/starchart/pull/492), [456](https://github.com/DevelopingSpace/starchart/pull/456)                               |
 | Denes Adam Dolhay      | [Removing outdated records](https://dev.to/dadolhay/removing-outdated-records-23am) | [479 - DNS cleanup](https://github.com/DevelopingSpace/starchart/pull/479) |
 | Wonkeun No             | [What is DNS Record?](https://dev.to/genne23v/what-is-dns-record-1cbk) | [449](https://github.com/DevelopingSpace/starchart/pull/449), [452](https://github.com/DevelopingSpace/starchart/pull/452), [480](https://github.com/DevelopingSpace/starchart/pull/480) |
 | Chen-Yuan Chu          | [Creating Releases And Returned Error](https://dev.to/cychu42/creating-releases-and-returned-error-ob4) | [Issue#392](https://github.com/DevelopingSpace/starchart/issues/392) [PR#483](https://github.com/DevelopingSpace/starchart/pull/483)|
