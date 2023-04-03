@@ -140,7 +140,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Wonkeun No             | [What is DNS Record?](https://dev.to/genne23v/what-is-dns-record-1cbk) | [449](https://github.com/DevelopingSpace/starchart/pull/449), [452](https://github.com/DevelopingSpace/starchart/pull/452), [480](https://github.com/DevelopingSpace/starchart/pull/480) |
 | Chen-Yuan Chu          | [Creating Releases And Returned Error](https://dev.to/cychu42/creating-releases-and-returned-error-ob4) | [Issue#392](https://github.com/DevelopingSpace/starchart/issues/392) [PR#483](https://github.com/DevelopingSpace/starchart/pull/483)|
 | Taimoor Dawami         |                  |                                 |
-| Eakampreet Singh       |                  |                                 |
+| Eakampreet Singh       | [Starchart: Milestone 0.8](https://dev.to/eakam/starchart-milestone-08-2pb6) | [457](https://github.com/DevelopingSpace/starchart/pull/457), [487](https://github.com/DevelopingSpace/starchart/pull/487), [Issue 420 - Postponed for now](https://github.com/DevelopingSpace/starchart/issues/420) |
 | Tymur Levtsun          | [Week 11](https://dev.to/myrfion/week-11-admin-and-sheriff-1ea6)                 |      [PR451](https://github.com/DevelopingSpace/starchart/pull/451)                           |
 
 ## Week 12
