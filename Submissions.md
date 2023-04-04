@@ -134,7 +134,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
-| Stefan Frunza          | [Catchy Title](https://dev.to/sfrunza13/patching-and-pretending-3981)                 |  [501](https://github.com/DevelopingSpace/starchart/pull/501),[466](https://github.com/DevelopingSpace/starchart/pull/466)                               |
+| Stefan Frunza          | [Patching and Pretending](https://dev.to/sfrunza13/patching-and-pretending-3981)                 |  [501](https://github.com/DevelopingSpace/starchart/pull/501),[466](https://github.com/DevelopingSpace/starchart/pull/466)                               |
 | Mario Leonardo         | [Week 11](https://dev.to/ririio/where-laziness-is-destructive-15ha)  |  [454](https://github.com/DevelopingSpace/starchart/issues/454), [489](https://github.com/DevelopingSpace/starchart/pull/489), [492](https://github.com/DevelopingSpace/starchart/pull/492), [456](https://github.com/DevelopingSpace/starchart/pull/456)                               |
 | Denes Adam Dolhay      | [Removing outdated records](https://dev.to/dadolhay/removing-outdated-records-23am) | [479 - DNS cleanup](https://github.com/DevelopingSpace/starchart/pull/479) |
 | Wonkeun No             | [What is DNS Record?](https://dev.to/genne23v/what-is-dns-record-1cbk) | [449](https://github.com/DevelopingSpace/starchart/pull/449), [452](https://github.com/DevelopingSpace/starchart/pull/452), [480](https://github.com/DevelopingSpace/starchart/pull/480) |
