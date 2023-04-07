@@ -151,7 +151,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      | [Reconciler core](https://dev.to/dadolhay/the-reconciler-concept-5dpp) | [441 - Reconciler engine](https://github.com/DevelopingSpace/starchart/pull/441) |
 | Wonkeun No             |                  |                                 |
-| Chen-Yuan Chu          |                  |                                 |
+| Chen-Yuan Chu          |                  | [PR#533](https://github.com/DevelopingSpace/starchart/pull/533), [PR#542](https://github.com/DevelopingSpace/starchart/pull/542) |
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
 | Tymur Levtsun          |                  |                                 |
@@ -177,7 +177,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      | [TXT record handling](https://dev.to/dadolhay/handling-txt-records-with-route53-353d) | [465 - Reconciler TXT record handling](https://github.com/DevelopingSpace/starchart/pull/465) |
 | Wonkeun No             |                  |                                 |
-| Chen-Yuan Chu          |                  |  [PR#533](https://github.com/DevelopingSpace/starchart/pull/533), [PR#542](https://github.com/DevelopingSpace/starchart/pull/542)   |
+| Chen-Yuan Chu          |                  |                                 |
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
 | Tymur Levtsun          |                  |                                 |
