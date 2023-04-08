@@ -150,7 +150,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Stefan Frunza          |                  |                                 |
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      | [Reconciler core](https://dev.to/dadolhay/the-reconciler-concept-5dpp) | [441 - Reconciler engine](https://github.com/DevelopingSpace/starchart/pull/441) |
-| Wonkeun No             | []() | [509](https://github.com/DevelopingSpace/starchart/pull/509), [514](https://github.com/DevelopingSpace/starchart/pull/514), [541](https://github.com/DevelopingSpace/starchart/pull/541) |
+| Wonkeun No             | [What is HTTPS?](https://dev.to/genne23v/what-is-https-32i7) | [509](https://github.com/DevelopingSpace/starchart/pull/509), [514](https://github.com/DevelopingSpace/starchart/pull/514), [541](https://github.com/DevelopingSpace/starchart/pull/541) |
 | Chen-Yuan Chu          | [Recycle Code: CNAME & Re-request](https://dev.to/cychu42/recycle-code-cname-re-request-3c1f) | [PR#533](https://github.com/DevelopingSpace/starchart/pull/533), [PR#542](https://github.com/DevelopingSpace/starchart/pull/542) |
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
