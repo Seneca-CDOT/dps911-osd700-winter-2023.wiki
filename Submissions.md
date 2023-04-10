@@ -147,7 +147,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
-| Stefan Frunza          |                  |                                 |
+| Stefan Frunza          | [Finishing Impersonation](https://dev.to/sfrunza13/finishing-impersonation-38f9)                 | [#547](https://github.com/DevelopingSpace/starchart/pull/547)                                |
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      | [Reconciler core](https://dev.to/dadolhay/the-reconciler-concept-5dpp) | [441 - Reconciler engine](https://github.com/DevelopingSpace/starchart/pull/441) |
 | Wonkeun No             | [What is HTTPS?](https://dev.to/genne23v/what-is-https-32i7) | [509](https://github.com/DevelopingSpace/starchart/pull/509), [514](https://github.com/DevelopingSpace/starchart/pull/514), [541](https://github.com/DevelopingSpace/starchart/pull/541) |
