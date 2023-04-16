@@ -163,7 +163,8 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Stefan Frunza          |  [Actions](https://dev.to/sfrunza13/git-actions-3phi)                |   [#563](https://github.com/DevelopingSpace/starchart/pull/563), [#590](https://github.com/DevelopingSpace/starchart/pull/590), [#609](https://github.com/DevelopingSpace/starchart/pull/609)                              |
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      | [Reconciler queue](https://dev.to/dadolhay/the-reconciler-queue-36a6) | [447 - Reconciler queue](https://github.com/DevelopingSpace/starchart/pull/447) |
-| Wonkeun No             | []() |  |
+| Wonkeun No             | []() | [PR-570](https://github.com/DevelopingSpace/starchart/pull/570), [PR-583](https://github.com/DevelopingSpace/starchart/pull/583) |
+
 | Chen-Yuan Chu          | [Starchart: Migration!](https://dev.to/cychu42/starchart-migration-3mba) | [PR#578](https://github.com/DevelopingSpace/starchart/pull/578), [PR#601](https://github.com/DevelopingSpace/starchart/pull/601)  |
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
@@ -176,7 +177,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Stefan Frunza          |                  |                                 |
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      | [TXT record handling](https://dev.to/dadolhay/handling-txt-records-with-route53-353d) | [465 - Reconciler TXT record handling](https://github.com/DevelopingSpace/starchart/pull/465) |
-| Wonkeun No             | []() | [PR-570](https://github.com/DevelopingSpace/starchart/pull/570), [PR-583](https://github.com/DevelopingSpace/starchart/pull/583) |
+| Wonkeun No             | []() | [](), []() |
 | Chen-Yuan Chu          |                  |                                 |
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
