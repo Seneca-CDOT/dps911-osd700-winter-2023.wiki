@@ -160,7 +160,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
-| Stefan Frunza          |  [Actions](https://dev.to/sfrunza13/git-actions-3phi)                |   [#563](https://github.com/DevelopingSpace/starchart/pull/563), [#590](https://github.com/DevelopingSpace/starchart/pull/590), [#609](https://github.com/DevelopingSpace/starchart/pull/609)                              |
+| Stefan Frunza          |  [Actions](https://dev.to/sfrunza13/git-actions-3phi)                |   [#563](https://github.com/DevelopingSpace/starchart/pull/563), [#590](https://github.com/DevelopingSpace/starchart/pull/590), [#609](https://github.com/DevelopingSpace/starchart/pull/609), [#623](https://github.com/DevelopingSpace/starchart/pull/623)                             |
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      | [Reconciler queue](https://dev.to/dadolhay/the-reconciler-queue-36a6) | [447 - Reconciler queue](https://github.com/DevelopingSpace/starchart/pull/447) |
 | Wonkeun No             | []() | [PR-570](https://github.com/DevelopingSpace/starchart/pull/570), [PR-583](https://github.com/DevelopingSpace/starchart/pull/583) |
