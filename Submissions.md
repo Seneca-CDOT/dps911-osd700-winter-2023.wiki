@@ -167,7 +167,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Chen-Yuan Chu          | [Starchart: Migration!](https://dev.to/cychu42/starchart-migration-3mba) | [PR#578](https://github.com/DevelopingSpace/starchart/pull/578), [PR#601](https://github.com/DevelopingSpace/starchart/pull/601)  |
 | Taimoor Dawami         |  _available soon_                |   [566](https://github.com/DevelopingSpace/starchart/pull/566), [615](https://github.com/DevelopingSpace/starchart/pull/615), [552](https://github.com/DevelopingSpace/starchart/pull/561)                              |
 | Eakampreet Singh       |                  |                                 |
-| Tymur Levtsun          |                  |                                 |
+| Tymur Levtsun          | [Week 13: User deletion feature](https://dev.to/myrfion/week-13-user-deletion-feature-3nke)                 |  [PR607](https://github.com/DevelopingSpace/starchart/pull/607)                               |
 
 ## Week 14
 
