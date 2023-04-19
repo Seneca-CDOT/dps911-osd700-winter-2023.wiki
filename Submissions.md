@@ -161,7 +161,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
 | Stefan Frunza          |  [Actions](https://dev.to/sfrunza13/git-actions-3phi)                |   [#563](https://github.com/DevelopingSpace/starchart/pull/563), [#590](https://github.com/DevelopingSpace/starchart/pull/590), [#609](https://github.com/DevelopingSpace/starchart/pull/609), [#623](https://github.com/DevelopingSpace/starchart/pull/623)                             |
-| Mario Leonardo         |                  |                                 |
+| Mario Leonardo         | [Starchart: 1.0a](https://dev.to/ririio/starchart-10a-3c2b)                 |   [612](https://github.com/DevelopingSpace/starchart/pull/612), [565](https://github.com/DevelopingSpace/starchart/pull/565), [585](https://github.com/DevelopingSpace/starchart/pull/585)                              |
 | Denes Adam Dolhay      | [Reconciler queue](https://dev.to/dadolhay/the-reconciler-queue-36a6) | [447 - Reconciler queue](https://github.com/DevelopingSpace/starchart/pull/447) |
 | Wonkeun No             | [Writing Playwright UI test](https://dev.to/genne23v/writing-playwright-ui-test-4g93) | [PR-570](https://github.com/DevelopingSpace/starchart/pull/570), [PR-583](https://github.com/DevelopingSpace/starchart/pull/583) |
 | Chen-Yuan Chu          | [Starchart: Migration!](https://dev.to/cychu42/starchart-migration-3mba) | [PR#578](https://github.com/DevelopingSpace/starchart/pull/578), [PR#601](https://github.com/DevelopingSpace/starchart/pull/601)  |
