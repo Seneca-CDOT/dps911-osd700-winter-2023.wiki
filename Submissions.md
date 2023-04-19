@@ -166,7 +166,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Wonkeun No             | [Writing Playwright UI test](https://dev.to/genne23v/writing-playwright-ui-test-4g93) | [PR-570](https://github.com/DevelopingSpace/starchart/pull/570), [PR-583](https://github.com/DevelopingSpace/starchart/pull/583) |
 | Chen-Yuan Chu          | [Starchart: Migration!](https://dev.to/cychu42/starchart-migration-3mba) | [PR#578](https://github.com/DevelopingSpace/starchart/pull/578), [PR#601](https://github.com/DevelopingSpace/starchart/pull/601)  |
 | Taimoor Dawami         |  _available soon_                |   [566](https://github.com/DevelopingSpace/starchart/pull/566), [615](https://github.com/DevelopingSpace/starchart/pull/615), [552](https://github.com/DevelopingSpace/starchart/pull/561)                              |
-| Eakampreet Singh       |                  |                                 |
+| Eakampreet Singh       | [Starchart: Milestone 1.0a](https://dev.to/eakam/starchart-milestone-10a-g6h) | [620](https://github.com/DevelopingSpace/starchart/pull/620), [619](https://github.com/DevelopingSpace/starchart/pull/619), [614](https://github.com/DevelopingSpace/starchart/pull/614), [576](https://github.com/DevelopingSpace/starchart/pull/576), [556](https://github.com/DevelopingSpace/starchart/pull/556) |
 | Tymur Levtsun          | [Week 13: User deletion feature](https://dev.to/myrfion/week-13-user-deletion-feature-3nke)                 |  [PR607](https://github.com/DevelopingSpace/starchart/pull/607)                               |
 
 ## Week 14
