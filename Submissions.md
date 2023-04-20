@@ -173,7 +173,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 
 |Name                    | Blog/Video (URLs)| Completed PRs/Other Work (URLs) |
 |------------------------|------------------|---------------------------------|
-| Stefan Frunza          |                  |                                 |
+| Stefan Frunza          |  [#A beginning's end](https://dev.to/sfrunza13/10-release-n95)                |      [#657](https://github.com/DevelopingSpace/starchart/pull/657)                           |
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      | [TXT record handling](https://dev.to/dadolhay/handling-txt-records-with-route53-353d) | [465 - Reconciler TXT record handling](https://github.com/DevelopingSpace/starchart/pull/465) |
 | Wonkeun No             | []() | [](), []() |
