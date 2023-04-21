@@ -177,7 +177,7 @@ Each student is responsible to keep this page updated weekly with all progress o
 | Mario Leonardo         |                  |                                 |
 | Denes Adam Dolhay      | [TXT record handling](https://dev.to/dadolhay/handling-txt-records-with-route53-353d) | [465 - Reconciler TXT record handling](https://github.com/DevelopingSpace/starchart/pull/465) |
 | Wonkeun No             | []() | [](), []() |
-| Chen-Yuan Chu          |                  |  [PR#633](https://github.com/DevelopingSpace/starchart/pull/633), [PR#630](https://github.com/DevelopingSpace/starchart/pull/630) |
+| Chen-Yuan Chu          | [Starchart: 1.0.0 Release](https://dev.to/cychu42/starchart-100-release-1el7) |  [PR#633](https://github.com/DevelopingSpace/starchart/pull/633), [PR#630](https://github.com/DevelopingSpace/starchart/pull/630) |
 | Taimoor Dawami         |                  |                                 |
 | Eakampreet Singh       |                  |                                 |
 | Tymur Levtsun          |                  |                                 |
